@@ -3,7 +3,7 @@ import PackageDescription
 
 let package = Package(
     name: "ironSourceMediationGeniee",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v13)],
     products: [
         .library(
             name: "ironSourceMediationGeniee",
@@ -13,7 +13,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/geniee-ssp/swift-package-manager-geniee-ios-sdk.git",
-            from: "8.4.3"
+            from: "8.5.1"
         ),
         .package(
             url: "https://github.com/ironsource-mobile/Unity-Mediation-iAds-Swift-Package.git",
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "ironSourceMediationGeniee",
-            url: "https://github.com/geniee-ssp/iron-source-ios-mediation-geniee/releases/download/9.4.100/ironSourceMediationGeniee.9.4.1.0.zip",
-            checksum: "dae80f7c9c05bf8297b690b61744d03cbc64aa25e8347d205d5114972ecccc6a"
+            url: "https://github.com/geniee-ssp/iron-source-ios-mediation-geniee/releases/download/9.4.101/ironSourceMediationGeniee.9.4.1.1.zip",
+            checksum: "d6a15649dfd84f5c70cf0e3a6b04ce1dd4822d1bdf16c10a59a1cd1f38849e67"
         )
     ]
 )
